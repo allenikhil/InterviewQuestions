@@ -9,7 +9,7 @@ public class ReverseArray {
         char[] rev = reverseArray(chars);
         println("revers:" + new String(rev));
     }
-    public static char[] reverseArray(char ch[])
+    public static char[] reverseArray(char[] ch)
     {
         char temp;
         int i=0;

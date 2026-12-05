@@ -10,7 +10,7 @@ public class SentenceToHashtag {
         String sentence = "java programming interview preparation";
 
         String hashTag= Arrays.stream(sentence.trim().split("\\s+"))
-                .filter(w->w!=null && !w.isEmpty())
+                .filter(w-> !w.isEmpty())
                 .map(w->Character.toUpperCase(w.charAt(0))
                         +w.substring(1).toLowerCase())
                 .collect(Collectors.joining("","#",""));
